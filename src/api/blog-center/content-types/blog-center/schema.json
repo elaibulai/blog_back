@@ -1,0 +1,29 @@
+{
+  "kind": "singleType",
+  "collectionName": "blog_centers",
+  "info": {
+    "singularName": "blog-center",
+    "pluralName": "blog-centers",
+    "displayName": "blogCenter"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "banner": {
+      "type": "component",
+      "component": "shared.banner",
+      "repeatable": false
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
+    }
+  }
+}

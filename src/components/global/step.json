@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_global_steps",
+  "info": {
+    "displayName": "step"
+  },
+  "options": {},
+  "attributes": {
+    "img": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "tip": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "list": {
+      "type": "component",
+      "component": "global.step-list",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

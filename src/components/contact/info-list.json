@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_contact_info_lists",
+  "info": {
+    "displayName": "infoList"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text"
+    },
+    "img": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    }
+  },
+  "config": {}
+}

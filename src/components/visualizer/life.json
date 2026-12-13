@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_visualizer_lives",
+  "info": {
+    "displayName": "life"
+  },
+  "options": {},
+  "attributes": {
+    "tip": {
+      "type": "string"
+    },
+    "title": {
+      "type": "text"
+    },
+    "desc": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

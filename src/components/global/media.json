@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_global_media",
+  "info": {
+    "displayName": "media"
+  },
+  "options": {},
+  "attributes": {
+    "svg": {
+      "type": "enumeration",
+      "enum": [
+        "Facebook",
+        "Tiktok",
+        "Instagram",
+        "Youtobe",
+        "WeChat",
+        "Whatsapp",
+        "Reddit",
+        "Telegram",
+        "Messenger"
+      ]
+    },
+    "link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

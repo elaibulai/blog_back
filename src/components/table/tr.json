@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_table_trs",
+  "info": {
+    "displayName": "tr"
+  },
+  "options": {},
+  "attributes": {
+    "td": {
+      "type": "component",
+      "component": "table.td",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

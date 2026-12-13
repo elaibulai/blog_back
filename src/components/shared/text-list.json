@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_shared_text_lists",
+  "info": {
+    "displayName": "textList"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

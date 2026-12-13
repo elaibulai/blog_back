@@ -1,0 +1,35 @@
+{
+  "kind": "collectionType",
+  "collectionName": "dicts",
+  "info": {
+    "singularName": "dict",
+    "pluralName": "dicts",
+    "displayName": "dict"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "key": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "value": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    }
+  }
+}

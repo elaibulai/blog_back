@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_case_threes",
+  "info": {
+    "displayName": "three"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "desc": {
+      "type": "text"
+    },
+    "list": {
+      "type": "component",
+      "component": "case.three-list",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

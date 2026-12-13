@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_about_contents",
+  "info": {
+    "displayName": "content"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "desc": {
+      "type": "text"
+    },
+    "list": {
+      "type": "component",
+      "component": "shared.img-list",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

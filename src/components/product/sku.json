@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_product_skus",
+  "info": {
+    "displayName": "sku"
+  },
+  "options": {},
+  "attributes": {
+    "tag": {
+      "type": "string"
+    },
+    "attribute": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

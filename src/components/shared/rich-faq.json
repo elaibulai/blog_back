@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_shared_rich_faqs",
+  "info": {
+    "displayName": "RichFAQ"
+  },
+  "options": {},
+  "attributes": {
+    "list": {
+      "type": "component",
+      "component": "shared.list",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_shared_rich_image_texts",
+  "info": {
+    "displayName": "RichImageText"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "component",
+      "component": "shared.rich-single-image",
+      "repeatable": false
+    },
+    "text": {
+      "type": "component",
+      "component": "shared.rich-text",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

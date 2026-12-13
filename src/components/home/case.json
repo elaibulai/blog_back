@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_home_cases",
+  "info": {
+    "displayName": "case"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "desc": {
+      "type": "text"
+    },
+    "cases": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::case.case"
+    }
+  },
+  "config": {}
+}

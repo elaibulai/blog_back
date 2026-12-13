@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_table_one_tbodies",
+  "info": {
+    "displayName": "oneTbody"
+  },
+  "options": {},
+  "attributes": {
+    "tr": {
+      "type": "component",
+      "component": "table.tr",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

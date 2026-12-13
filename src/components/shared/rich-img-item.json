@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_shared_rich_img_items",
+  "info": {
+    "displayName": "RichImgItem"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "img": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_shared_rich_rels",
+  "info": {
+    "displayName": "RichRel"
+  },
+  "options": {},
+  "attributes": {
+    "body": {
+      "type": "text"
+    },
+    "author": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

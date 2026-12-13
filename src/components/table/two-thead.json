@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_table_two_theads",
+  "info": {
+    "displayName": "twoThead"
+  },
+  "options": {},
+  "attributes": {
+    "tr": {
+      "type": "component",
+      "component": "table.two-tr",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

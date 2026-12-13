@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_shared_rich_tables",
+  "info": {
+    "displayName": "RichTable"
+  },
+  "options": {},
+  "attributes": {
+    "thead": {
+      "type": "component",
+      "component": "table.thead",
+      "repeatable": false
+    },
+    "tbody": {
+      "type": "component",
+      "component": "table.tbody",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

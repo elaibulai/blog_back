@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_shared_rich_multi_images",
+  "info": {
+    "displayName": "RichMultiImage"
+  },
+  "options": {},
+  "attributes": {
+    "list": {
+      "type": "component",
+      "component": "shared.rich-img-item",
+      "repeatable": true
+    },
+    "width": {
+      "type": "integer"
+    },
+    "containerMaxWidth": {
+      "type": "integer"
+    },
+    "maxWidth": {
+      "type": "integer"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_table_three_theads",
+  "info": {
+    "displayName": "threeThead"
+  },
+  "options": {},
+  "attributes": {
+    "tr": {
+      "type": "component",
+      "component": "table.three-tr",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

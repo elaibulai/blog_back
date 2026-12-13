@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_shared_rich_single_images",
+  "info": {
+    "displayName": "RichSingleImage"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "width": {
+      "type": "integer",
+      "default": 100
+    },
+    "maxWidth": {
+      "type": "integer"
+    }
+  },
+  "config": {}
+}

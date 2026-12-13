@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_case_four_lists",
+  "info": {
+    "displayName": "fourList"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "cover": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "slug": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

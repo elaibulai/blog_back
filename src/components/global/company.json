@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_global_companies",
+  "info": {
+    "displayName": "company"
+  },
+  "options": {},
+  "attributes": {
+    "phone": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "address": {
+      "type": "text"
+    },
+    "whatsapp": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

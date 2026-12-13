@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_global_footers",
+  "info": {
+    "displayName": "footer"
+  },
+  "options": {},
+  "attributes": {
+    "copyright": {
+      "type": "text"
+    },
+    "media": {
+      "type": "component",
+      "component": "global.media",
+      "repeatable": true
+    },
+    "list": {
+      "type": "component",
+      "component": "global.list",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
