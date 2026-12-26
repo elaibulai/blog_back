@@ -15,26 +15,6 @@
     }
   },
   "attributes": {
-    "banner": {
-      "type": "component",
-      "pluginOptions": {
-        "i18n": {
-          "localized": true
-        }
-      },
-      "component": "home.banner",
-      "repeatable": false
-    },
-    "about": {
-      "type": "component",
-      "pluginOptions": {
-        "i18n": {
-          "localized": true
-        }
-      },
-      "component": "home.about",
-      "repeatable": false
-    },
     "seo": {
       "type": "component",
       "pluginOptions": {
@@ -45,34 +25,54 @@
       "component": "shared.seo",
       "repeatable": false
     },
-    "products": {
+    "marquee": {
       "type": "component",
       "pluginOptions": {
         "i18n": {
           "localized": true
         }
       },
-      "component": "home.products",
+      "component": "shared.text-list",
+      "repeatable": true
+    },
+    "hero": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "home.hero",
       "repeatable": false
     },
-    "deck": {
+    "intro": {
       "type": "component",
       "pluginOptions": {
         "i18n": {
           "localized": true
         }
       },
-      "component": "home.deck",
+      "component": "home.intro",
       "repeatable": false
     },
-    "case": {
+    "life": {
       "type": "component",
       "pluginOptions": {
         "i18n": {
           "localized": true
         }
       },
-      "component": "home.case",
+      "component": "home.life",
+      "repeatable": false
+    },
+    "work": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "home.work",
       "repeatable": false
     }
   }

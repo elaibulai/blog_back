@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_product_outros",
+  "info": {
+    "displayName": "outro"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "desc": {
+      "type": "text"
+    },
+    "primary": {
+      "type": "string"
+    },
+    "secondary": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

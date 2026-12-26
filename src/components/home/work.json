@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_home_works",
+  "info": {
+    "displayName": "work"
+  },
+  "options": {},
+  "attributes": {
+    "index": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "desc": {
+      "type": "text"
+    },
+    "all": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -5,18 +5,33 @@
   },
   "options": {},
   "attributes": {
-    "copyright": {
-      "type": "text"
+    "ctaEyebrow": {
+      "type": "string"
     },
-    "media": {
+    "socials": {
       "type": "component",
       "component": "global.media",
       "repeatable": true
     },
-    "list": {
+    "links": {
       "type": "component",
       "component": "global.list",
       "repeatable": true
+    },
+    "cta": {
+      "type": "string"
+    },
+    "ctaDesc": {
+      "type": "text"
+    },
+    "desc": {
+      "type": "text"
+    },
+    "rights": {
+      "type": "string"
+    },
+    "built": {
+      "type": "string"
     }
   },
   "config": {}

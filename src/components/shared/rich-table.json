@@ -4,17 +4,6 @@
     "displayName": "RichTable"
   },
   "options": {},
-  "attributes": {
-    "thead": {
-      "type": "component",
-      "component": "table.thead",
-      "repeatable": false
-    },
-    "tbody": {
-      "type": "component",
-      "component": "table.tbody",
-      "repeatable": false
-    }
-  },
+  "attributes": {},
   "config": {}
 }

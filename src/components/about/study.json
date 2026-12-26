@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_about_studies",
+  "info": {
+    "displayName": "study"
+  },
+  "options": {},
+  "attributes": {
+    "index": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "desc": {
+      "type": "text"
+    },
+    "items": {
+      "type": "component",
+      "component": "about.study-list",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

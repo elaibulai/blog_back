@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_product_smalls",
+  "info": {
+    "displayName": "small"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "info": {
+      "type": "string"
+    },
+    "note": {
+      "type": "text"
+    },
+    "href": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

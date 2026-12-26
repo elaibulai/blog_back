@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_about_characters",
+  "info": {
+    "displayName": "character"
+  },
+  "options": {},
+  "attributes": {
+    "index": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "desc": {
+      "type": "text"
+    },
+    "items": {
+      "type": "component",
+      "component": "about.ch-list",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

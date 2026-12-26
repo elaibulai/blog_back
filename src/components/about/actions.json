@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_about_actions",
+  "info": {
+    "displayName": "actions"
+  },
+  "options": {},
+  "attributes": {
+    "primary": {
+      "type": "string"
+    },
+    "secondary": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

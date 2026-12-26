@@ -1,131 +1,143 @@
 import type { Schema, Struct } from '@strapi/strapi';
 
-export interface AboutContent extends Struct.ComponentSchema {
-  collectionName: 'components_about_contents';
+export interface AboutActions extends Struct.ComponentSchema {
+  collectionName: 'components_about_actions';
   info: {
-    displayName: 'content';
+    displayName: 'actions';
+  };
+  attributes: {
+    primary: Schema.Attribute.String;
+    secondary: Schema.Attribute.String;
+  };
+}
+
+export interface AboutChList extends Struct.ComponentSchema {
+  collectionName: 'components_about_ch_lists';
+  info: {
+    displayName: 'chList';
   };
   attributes: {
     desc: Schema.Attribute.Text;
-    list: Schema.Attribute.Component<'shared.img-list', true>;
     title: Schema.Attribute.String;
   };
 }
 
-export interface CaseFour extends Struct.ComponentSchema {
-  collectionName: 'components_case_fours';
+export interface AboutCharacter extends Struct.ComponentSchema {
+  collectionName: 'components_about_characters';
   info: {
-    displayName: 'four';
-  };
-  attributes: {
-    list: Schema.Attribute.Component<'case.four-list', true>;
-  };
-}
-
-export interface CaseFourList extends Struct.ComponentSchema {
-  collectionName: 'components_case_four_lists';
-  info: {
-    displayName: 'fourList';
-  };
-  attributes: {
-    cover: Schema.Attribute.Media<'images' | 'files'>;
-    slug: Schema.Attribute.String;
-    title: Schema.Attribute.String;
-  };
-}
-
-export interface CaseOne extends Struct.ComponentSchema {
-  collectionName: 'components_case_ones';
-  info: {
-    displayName: 'one';
-  };
-  attributes: {
-    list: Schema.Attribute.Component<'case.one-list', true>;
-  };
-}
-
-export interface CaseOneList extends Struct.ComponentSchema {
-  collectionName: 'components_case_one_lists';
-  info: {
-    displayName: 'oneList';
-  };
-  attributes: {
-    cover: Schema.Attribute.Media<'images' | 'files'>;
-    desc: Schema.Attribute.Text;
-    slug: Schema.Attribute.String;
-    title: Schema.Attribute.String;
-  };
-}
-
-export interface CaseThree extends Struct.ComponentSchema {
-  collectionName: 'components_case_threes';
-  info: {
-    displayName: 'three';
+    displayName: 'character';
   };
   attributes: {
     desc: Schema.Attribute.Text;
-    list: Schema.Attribute.Component<'case.three-list', true>;
+    index: Schema.Attribute.String;
+    items: Schema.Attribute.Component<'about.ch-list', true>;
+    label: Schema.Attribute.String;
     title: Schema.Attribute.String;
   };
 }
 
-export interface CaseThreeList extends Struct.ComponentSchema {
-  collectionName: 'components_case_three_lists';
+export interface AboutOutro extends Struct.ComponentSchema {
+  collectionName: 'components_about_outros';
   info: {
-    displayName: 'threeList';
-  };
-  attributes: {
-    back: Schema.Attribute.Media<'images' | 'files'>;
-    img: Schema.Attribute.Media<'images' | 'files'>;
-    title: Schema.Attribute.String;
-  };
-}
-
-export interface ContactConList extends Struct.ComponentSchema {
-  collectionName: 'components_contact_con_lists';
-  info: {
-    displayName: 'conList';
+    displayName: 'outro';
   };
   attributes: {
     desc: Schema.Attribute.Text;
-    img: Schema.Attribute.Media<'images' | 'files'>;
-    link: Schema.Attribute.String;
+    primary: Schema.Attribute.String;
     title: Schema.Attribute.String;
   };
 }
 
-export interface ContactInfo extends Struct.ComponentSchema {
-  collectionName: 'components_contact_infos';
+export interface AboutProfile extends Struct.ComponentSchema {
+  collectionName: 'components_about_profiles';
   info: {
-    displayName: 'info';
+    displayName: 'profile';
   };
   attributes: {
-    list: Schema.Attribute.Component<'contact.info-list', true>;
+    monogram: Schema.Attribute.String;
+    note: Schema.Attribute.String;
+    rows: Schema.Attribute.Component<'shared.list', true>;
     title: Schema.Attribute.String;
   };
 }
 
-export interface ContactInfoList extends Struct.ComponentSchema {
-  collectionName: 'components_contact_info_lists';
+export interface AboutStack extends Struct.ComponentSchema {
+  collectionName: 'components_about_stacks';
   info: {
-    displayName: 'infoList';
-  };
-  attributes: {
-    img: Schema.Attribute.Media<'images' | 'files'>;
-    text: Schema.Attribute.Text;
-  };
-}
-
-export interface ContactList extends Struct.ComponentSchema {
-  collectionName: 'components_contact_lists';
-  info: {
-    displayName: 'list';
+    displayName: 'stack';
   };
   attributes: {
     desc: Schema.Attribute.Text;
-    img: Schema.Attribute.Media<'images' | 'files'>;
-    link: Schema.Attribute.String;
+    groups: Schema.Attribute.Component<'about.stack-list', true>;
+    index: Schema.Attribute.String;
+    label: Schema.Attribute.String;
     title: Schema.Attribute.String;
+  };
+}
+
+export interface AboutStackList extends Struct.ComponentSchema {
+  collectionName: 'components_about_stack_lists';
+  info: {
+    displayName: 'stackList';
+  };
+  attributes: {
+    desc: Schema.Attribute.Text;
+    items: Schema.Attribute.Component<'shared.text-list', true>;
+    level: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface AboutStudy extends Struct.ComponentSchema {
+  collectionName: 'components_about_studies';
+  info: {
+    displayName: 'study';
+  };
+  attributes: {
+    desc: Schema.Attribute.Text;
+    index: Schema.Attribute.String;
+    items: Schema.Attribute.Component<'about.study-list', true>;
+    label: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface AboutStudyList extends Struct.ComponentSchema {
+  collectionName: 'components_about_study_lists';
+  info: {
+    displayName: 'studyList';
+  };
+  attributes: {
+    desc: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+    year: Schema.Attribute.String;
+  };
+}
+
+export interface ContactForm extends Struct.ComponentSchema {
+  collectionName: 'components_contact_forms';
+  info: {
+    displayName: 'form';
+  };
+  attributes: {
+    again: Schema.Attribute.String;
+    doneDesc: Schema.Attribute.String;
+    doneMail: Schema.Attribute.String;
+    doneTitle: Schema.Attribute.String;
+    email: Schema.Attribute.String;
+    emailPlaceholder: Schema.Attribute.String;
+    errEmail: Schema.Attribute.String;
+    errMessage: Schema.Attribute.String;
+    errName: Schema.Attribute.String;
+    message: Schema.Attribute.String;
+    messagePlaceholder: Schema.Attribute.String;
+    name: Schema.Attribute.String;
+    namePlaceholder: Schema.Attribute.String;
+    note: Schema.Attribute.String;
+    sending: Schema.Attribute.String;
+    submit: Schema.Attribute.String;
+    topic: Schema.Attribute.String;
+    topics: Schema.Attribute.Component<'shared.text-list', true>;
   };
 }
 
@@ -152,6 +164,17 @@ export interface ContactMedia extends Struct.ComponentSchema {
   };
 }
 
+export interface ContactSocials extends Struct.ComponentSchema {
+  collectionName: 'components_contact_socials';
+  info: {
+    displayName: 'socials';
+  };
+  attributes: {
+    href: Schema.Attribute.String;
+    label: Schema.Attribute.String;
+  };
+}
+
 export interface GlobalCompany extends Struct.ComponentSchema {
   collectionName: 'components_global_companies';
   info: {
@@ -160,8 +183,9 @@ export interface GlobalCompany extends Struct.ComponentSchema {
   attributes: {
     address: Schema.Attribute.Text;
     email: Schema.Attribute.String;
+    monogram: Schema.Attribute.String;
+    name: Schema.Attribute.String;
     phone: Schema.Attribute.String;
-    whatsapp: Schema.Attribute.String;
   };
 }
 
@@ -171,9 +195,14 @@ export interface GlobalFooter extends Struct.ComponentSchema {
     displayName: 'footer';
   };
   attributes: {
-    copyright: Schema.Attribute.Text;
-    list: Schema.Attribute.Component<'global.list', true>;
-    media: Schema.Attribute.Component<'global.media', true>;
+    built: Schema.Attribute.String;
+    cta: Schema.Attribute.String;
+    ctaDesc: Schema.Attribute.Text;
+    ctaEyebrow: Schema.Attribute.String;
+    desc: Schema.Attribute.Text;
+    links: Schema.Attribute.Component<'global.list', true>;
+    rights: Schema.Attribute.String;
+    socials: Schema.Attribute.Component<'global.media', true>;
   };
 }
 
@@ -183,8 +212,8 @@ export interface GlobalLinkList extends Struct.ComponentSchema {
     displayName: 'linkList';
   };
   attributes: {
-    link: Schema.Attribute.String;
-    text: Schema.Attribute.String;
+    href: Schema.Attribute.String;
+    label: Schema.Attribute.String;
   };
 }
 
@@ -194,7 +223,7 @@ export interface GlobalList extends Struct.ComponentSchema {
     displayName: 'list';
   };
   attributes: {
-    list: Schema.Attribute.Component<'global.link-list', true>;
+    items: Schema.Attribute.Component<'global.link-list', true>;
     title: Schema.Attribute.String;
   };
 }
@@ -205,8 +234,8 @@ export interface GlobalMedia extends Struct.ComponentSchema {
     displayName: 'media';
   };
   attributes: {
-    link: Schema.Attribute.String;
-    svg: Schema.Attribute.Enumeration<
+    href: Schema.Attribute.String;
+    label: Schema.Attribute.Enumeration<
       [
         'Facebook',
         'Tiktok',
@@ -222,200 +251,178 @@ export interface GlobalMedia extends Struct.ComponentSchema {
   };
 }
 
-export interface GlobalOneList extends Struct.ComponentSchema {
-  collectionName: 'components_global_one_lists';
+export interface HomeCard extends Struct.ComponentSchema {
+  collectionName: 'components_home_cards';
   info: {
-    displayName: 'oneList';
+    displayName: 'card';
   };
   attributes: {
-    desc: Schema.Attribute.Text;
+    location: Schema.Attribute.String;
+    monogram: Schema.Attribute.String;
+    name: Schema.Attribute.String;
+    nameEn: Schema.Attribute.String;
+    period: Schema.Attribute.String;
+    role: Schema.Attribute.String;
+    tags: Schema.Attribute.Component<'shared.text-list', true>;
+  };
+}
+
+export interface HomeEntries extends Struct.ComponentSchema {
+  collectionName: 'components_home_entries';
+  info: {
+    displayName: 'entries';
+  };
+  attributes: {
+    desc: Schema.Attribute.String;
+    href: Schema.Attribute.String;
+    icon: Schema.Attribute.String;
     title: Schema.Attribute.String;
   };
 }
 
-export interface GlobalStep extends Struct.ComponentSchema {
-  collectionName: 'components_global_steps';
+export interface HomeFacts extends Struct.ComponentSchema {
+  collectionName: 'components_home_facts';
   info: {
-    displayName: 'step';
+    displayName: 'facts';
   };
   attributes: {
-    img: Schema.Attribute.Media<'images' | 'files'>;
-    list: Schema.Attribute.Component<'global.step-list', true>;
-    tip: Schema.Attribute.String;
+    label: Schema.Attribute.String;
+    value: Schema.Attribute.String;
+  };
+}
+
+export interface HomeHero extends Struct.ComponentSchema {
+  collectionName: 'components_home_heroes';
+  info: {
+    displayName: 'hero';
+  };
+  attributes: {
+    card: Schema.Attribute.Component<'home.card', false>;
+    desc: Schema.Attribute.String;
+    eyebrow: Schema.Attribute.String;
+    greeting: Schema.Attribute.String;
+    name: Schema.Attribute.String;
+    primary: Schema.Attribute.String;
+    role: Schema.Attribute.String;
+    scroll: Schema.Attribute.String;
+    secondary: Schema.Attribute.String;
+    stats: Schema.Attribute.Component<'home.stats', true>;
+  };
+}
+
+export interface HomeIntro extends Struct.ComponentSchema {
+  collectionName: 'components_home_intros';
+  info: {
+    displayName: 'intro';
+  };
+  attributes: {
+    currently: Schema.Attribute.Component<'shared.text-list', true>;
+    currentlyTitle: Schema.Attribute.String;
+    desc: Schema.Attribute.Text;
+    facts: Schema.Attribute.Component<'home.facts', true>;
+    index: Schema.Attribute.String;
+    label: Schema.Attribute.String;
+    lead: Schema.Attribute.Text;
+    more: Schema.Attribute.String;
+    skills: Schema.Attribute.Component<'shared.text-list', true>;
+    skillsTitle: Schema.Attribute.String;
     title: Schema.Attribute.String;
   };
 }
 
-export interface GlobalStepList extends Struct.ComponentSchema {
-  collectionName: 'components_global_step_lists';
+export interface HomeLife extends Struct.ComponentSchema {
+  collectionName: 'components_home_lives';
   info: {
-    displayName: 'stepList';
+    displayName: 'life';
   };
   attributes: {
-    img: Schema.Attribute.Media<'images' | 'files'>;
-    text: Schema.Attribute.String;
-  };
-}
-
-export interface HomeAbout extends Struct.ComponentSchema {
-  collectionName: 'components_home_abouts';
-  info: {
-    displayName: 'about';
-  };
-  attributes: {
-    back: Schema.Attribute.Media<'images' | 'files'>;
+    all: Schema.Attribute.String;
     desc: Schema.Attribute.Text;
-    title: Schema.Attribute.String;
-    video: Schema.Attribute.Media<'files' | 'videos'>;
-  };
-}
-
-export interface HomeBanner extends Struct.ComponentSchema {
-  collectionName: 'components_home_banners';
-  info: {
-    displayName: 'banner';
-  };
-  attributes: {
-    list: Schema.Attribute.Component<'home.banner-list', true>;
-  };
-}
-
-export interface HomeBannerList extends Struct.ComponentSchema {
-  collectionName: 'components_home_banner_lists';
-  info: {
-    displayName: 'bannerList';
-  };
-  attributes: {
-    cover: Schema.Attribute.Media<'images' | 'files'>;
-    desc: Schema.Attribute.Text;
-    title: Schema.Attribute.Text;
-    video: Schema.Attribute.Media<'files' | 'videos'>;
-  };
-}
-
-export interface HomeCase extends Struct.ComponentSchema {
-  collectionName: 'components_home_cases';
-  info: {
-    displayName: 'case';
-  };
-  attributes: {
-    cases: Schema.Attribute.Relation<'oneToMany', 'api::case.case'>;
-    desc: Schema.Attribute.Text;
+    entries: Schema.Attribute.Component<'home.entries', true>;
+    index: Schema.Attribute.String;
+    label: Schema.Attribute.String;
     title: Schema.Attribute.String;
   };
 }
 
-export interface HomeDeck extends Struct.ComponentSchema {
-  collectionName: 'components_home_decks';
+export interface HomeMarquee extends Struct.ComponentSchema {
+  collectionName: 'components_home_marquees';
   info: {
-    displayName: 'deck';
+    displayName: 'marquee';
+  };
+  attributes: {};
+}
+
+export interface HomeStats extends Struct.ComponentSchema {
+  collectionName: 'components_home_stats';
+  info: {
+    displayName: 'stats';
   };
   attributes: {
-    bottomDesc: Schema.Attribute.Text;
-    bottomInfo: Schema.Attribute.String;
+    label: Schema.Attribute.String;
+    value: Schema.Attribute.String;
+  };
+}
+
+export interface HomeWork extends Struct.ComponentSchema {
+  collectionName: 'components_home_works';
+  info: {
+    displayName: 'work';
+  };
+  attributes: {
+    all: Schema.Attribute.String;
     desc: Schema.Attribute.Text;
-    imgs: Schema.Attribute.Media<'images' | 'files', true>;
-    info: Schema.Attribute.Text;
-    list: Schema.Attribute.Component<'shared.list', true>;
-    tip: Schema.Attribute.String;
+    index: Schema.Attribute.String;
+    label: Schema.Attribute.String;
     title: Schema.Attribute.String;
   };
 }
 
-export interface HomeProducts extends Struct.ComponentSchema {
-  collectionName: 'components_home_products';
+export interface ProductDetail extends Struct.ComponentSchema {
+  collectionName: 'components_product_details';
   info: {
-    displayName: 'products';
+    displayName: 'detail';
+  };
+  attributes: {
+    lead: Schema.Attribute.Text;
+    sections: Schema.Attribute.Component<'product.sections', true>;
+    stats: Schema.Attribute.Component<'shared.list', true>;
+  };
+}
+
+export interface ProductOutro extends Struct.ComponentSchema {
+  collectionName: 'components_product_outros';
+  info: {
+    displayName: 'outro';
   };
   attributes: {
     desc: Schema.Attribute.Text;
+    primary: Schema.Attribute.String;
+    secondary: Schema.Attribute.String;
     title: Schema.Attribute.String;
   };
 }
 
-export interface ProductBanner extends Struct.ComponentSchema {
-  collectionName: 'components_product_banners';
+export interface ProductSections extends Struct.ComponentSchema {
+  collectionName: 'components_product_sections';
   info: {
-    displayName: 'banner';
+    displayName: 'sections';
   };
   attributes: {
-    cover: Schema.Attribute.Media<'images' | 'files'>;
-    title: Schema.Attribute.Text;
-    video: Schema.Attribute.Media<'files' | 'videos'>;
-  };
-}
-
-export interface ProductColorList extends Struct.ComponentSchema {
-  collectionName: 'components_product_color_lists';
-  info: {
-    displayName: 'colorList';
-  };
-  attributes: {
-    afImg: Schema.Attribute.Media<'images' | 'files'>;
-    beImg: Schema.Attribute.Media<'images' | 'files'>;
-    color: Schema.Attribute.String;
-  };
-}
-
-export interface ProductInstall extends Struct.ComponentSchema {
-  collectionName: 'components_product_installs';
-  info: {
-    displayName: 'install';
-  };
-  attributes: {
-    desc: Schema.Attribute.Text;
-    list: Schema.Attribute.Component<'product.sys-list', true>;
-    tip: Schema.Attribute.String;
+    body: Schema.Attribute.Component<'shared.text-list', true>;
     title: Schema.Attribute.String;
   };
 }
 
-export interface ProductLive extends Struct.ComponentSchema {
-  collectionName: 'components_product_lives';
+export interface ProductSmall extends Struct.ComponentSchema {
+  collectionName: 'components_product_smalls';
   info: {
-    displayName: 'live';
+    displayName: 'small';
   };
   attributes: {
-    desc: Schema.Attribute.Text;
-    imgs: Schema.Attribute.Media<'images' | 'files', true>;
-    title: Schema.Attribute.String;
-  };
-}
-
-export interface ProductSku extends Struct.ComponentSchema {
-  collectionName: 'components_product_skus';
-  info: {
-    displayName: 'sku';
-  };
-  attributes: {
-    attribute: Schema.Attribute.Text;
-    tag: Schema.Attribute.String;
-  };
-}
-
-export interface ProductSysList extends Struct.ComponentSchema {
-  collectionName: 'components_product_sys_lists';
-  info: {
-    displayName: 'sysList';
-  };
-  attributes: {
-    img: Schema.Attribute.Media<'images'>;
-    text: Schema.Attribute.String;
-  };
-}
-
-export interface ProductSystem extends Struct.ComponentSchema {
-  collectionName: 'components_product_systems';
-  info: {
-    displayName: 'system';
-  };
-  attributes: {
-    desc: Schema.Attribute.Text;
-    imgList: Schema.Attribute.Component<'product.sys-list', true>;
+    href: Schema.Attribute.String;
     info: Schema.Attribute.String;
-    list: Schema.Attribute.Component<'product.sys-list', true>;
-    mainImg: Schema.Attribute.Media<'images' | 'files'>;
-    tip: Schema.Attribute.String;
+    note: Schema.Attribute.Text;
     title: Schema.Attribute.String;
   };
 }
@@ -470,8 +477,8 @@ export interface SharedList extends Struct.ComponentSchema {
     displayName: 'list';
   };
   attributes: {
-    desc: Schema.Attribute.Text;
-    title: Schema.Attribute.String;
+    label: Schema.Attribute.String;
+    value: Schema.Attribute.Text;
   };
 }
 
@@ -556,10 +563,7 @@ export interface SharedRichTable extends Struct.ComponentSchema {
   info: {
     displayName: 'RichTable';
   };
-  attributes: {
-    tbody: Schema.Attribute.Component<'table.tbody', false>;
-    thead: Schema.Attribute.Component<'table.thead', false>;
-  };
+  attributes: {};
 }
 
 export interface SharedRichText extends Struct.ComponentSchema {
@@ -607,262 +611,39 @@ export interface SharedTwo extends Struct.ComponentSchema {
   };
 }
 
-export interface TableOne extends Struct.ComponentSchema {
-  collectionName: 'components_table_ones';
-  info: {
-    displayName: 'one';
-  };
-  attributes: {
-    tbody: Schema.Attribute.Component<'table.one-tbody', false>;
-    thead: Schema.Attribute.Component<'table.one-thead', false>;
-  };
-}
-
-export interface TableOneTbody extends Struct.ComponentSchema {
-  collectionName: 'components_table_one_tbodies';
-  info: {
-    displayName: 'oneTbody';
-  };
-  attributes: {
-    tr: Schema.Attribute.Component<'table.tr', true>;
-  };
-}
-
-export interface TableOneThead extends Struct.ComponentSchema {
-  collectionName: 'components_table_one_theads';
-  info: {
-    displayName: 'oneThead';
-  };
-  attributes: {
-    tr: Schema.Attribute.Component<'table.tr', true>;
-  };
-}
-
-export interface TableTbody extends Struct.ComponentSchema {
-  collectionName: 'components_table_tbodies';
-  info: {
-    displayName: 'tbody';
-  };
-  attributes: {
-    tr: Schema.Attribute.Component<'table.tbody-tr', true>;
-  };
-}
-
-export interface TableTbodyTr extends Struct.ComponentSchema {
-  collectionName: 'components_table_tbody_trs';
-  info: {
-    displayName: 'tbodyTr';
-  };
-  attributes: {
-    td: Schema.Attribute.Component<'shared.text-list', true>;
-  };
-}
-
-export interface TableTd extends Struct.ComponentSchema {
-  collectionName: 'components_table_tds';
-  info: {
-    displayName: 'td';
-  };
-  attributes: {
-    text: Schema.Attribute.Text;
-  };
-}
-
-export interface TableThead extends Struct.ComponentSchema {
-  collectionName: 'components_table_theads';
-  info: {
-    displayName: 'thead';
-  };
-  attributes: {
-    tr: Schema.Attribute.Component<'table.thead-tr', true>;
-  };
-}
-
-export interface TableTheadTr extends Struct.ComponentSchema {
-  collectionName: 'components_table_thead_trs';
-  info: {
-    displayName: 'theadTr';
-  };
-  attributes: {
-    th: Schema.Attribute.Component<'shared.text-list', true>;
-  };
-}
-
-export interface TableThree extends Struct.ComponentSchema {
-  collectionName: 'components_table_threes';
-  info: {
-    displayName: 'three';
-  };
-  attributes: {
-    tbody: Schema.Attribute.Component<'table.three-tbody', false>;
-    thead: Schema.Attribute.Component<'table.three-thead', false>;
-  };
-}
-
-export interface TableThreeGroup extends Struct.ComponentSchema {
-  collectionName: 'components_table_three_groups';
-  info: {
-    displayName: 'threeGroup';
-  };
-  attributes: {
-    description: Schema.Attribute.Text;
-    tr: Schema.Attribute.Component<'table.three-tr', true>;
-  };
-}
-
-export interface TableThreeTbody extends Struct.ComponentSchema {
-  collectionName: 'components_table_three_tbodies';
-  info: {
-    displayName: 'threeTbody';
-  };
-  attributes: {
-    group: Schema.Attribute.Component<'table.three-group', true>;
-  };
-}
-
-export interface TableThreeTd extends Struct.ComponentSchema {
-  collectionName: 'components_table_three_tds';
-  info: {
-    displayName: 'threeTd';
-  };
-  attributes: {
-    text: Schema.Attribute.String;
-  };
-}
-
-export interface TableThreeThead extends Struct.ComponentSchema {
-  collectionName: 'components_table_three_theads';
-  info: {
-    displayName: 'threeThead';
-  };
-  attributes: {
-    tr: Schema.Attribute.Component<'table.three-tr', true>;
-  };
-}
-
-export interface TableThreeTr extends Struct.ComponentSchema {
-  collectionName: 'components_table_three_trs';
-  info: {
-    displayName: 'threeTr';
-  };
-  attributes: {
-    td: Schema.Attribute.Component<'table.three-td', true>;
-  };
-}
-
-export interface TableTr extends Struct.ComponentSchema {
-  collectionName: 'components_table_trs';
-  info: {
-    displayName: 'tr';
-  };
-  attributes: {
-    td: Schema.Attribute.Component<'table.td', true>;
-  };
-}
-
-export interface TableTwo extends Struct.ComponentSchema {
-  collectionName: 'components_table_twos';
-  info: {
-    displayName: 'two';
-  };
-  attributes: {
-    tbody: Schema.Attribute.Component<'table.two-tbody', false>;
-    thead: Schema.Attribute.Component<'table.two-thead', false>;
-  };
-}
-
-export interface TableTwoTbody extends Struct.ComponentSchema {
-  collectionName: 'components_table_two_tbodies';
-  info: {
-    displayName: 'twoTbody';
-  };
-  attributes: {
-    tr: Schema.Attribute.Component<'table.two-tr', true>;
-  };
-}
-
-export interface TableTwoTd extends Struct.ComponentSchema {
-  collectionName: 'components_table_two_tds';
-  info: {
-    displayName: 'twoTd';
-  };
-  attributes: {
-    attr: Schema.Attribute.Component<'shared.attr', true>;
-    img: Schema.Attribute.Media<'images'>;
-    text: Schema.Attribute.Text;
-    type: Schema.Attribute.Enumeration<['text', 'image', 'attr']> &
-      Schema.Attribute.DefaultTo<'text'>;
-  };
-}
-
-export interface TableTwoThead extends Struct.ComponentSchema {
-  collectionName: 'components_table_two_theads';
-  info: {
-    displayName: 'twoThead';
-  };
-  attributes: {
-    tr: Schema.Attribute.Component<'table.two-tr', true>;
-  };
-}
-
-export interface TableTwoTr extends Struct.ComponentSchema {
-  collectionName: 'components_table_two_trs';
-  info: {
-    displayName: 'twoTr';
-  };
-  attributes: {
-    td: Schema.Attribute.Component<'table.two-td', true>;
-  };
-}
-
-export interface VisualizerLife extends Struct.ComponentSchema {
-  collectionName: 'components_visualizer_lives';
-  info: {
-    displayName: 'life';
-  };
-  attributes: {
-    desc: Schema.Attribute.Text;
-    tip: Schema.Attribute.String;
-    title: Schema.Attribute.Text;
-  };
-}
-
 declare module '@strapi/strapi' {
   export namespace Public {
     export interface ComponentSchemas {
-      'about.content': AboutContent;
-      'case.four': CaseFour;
-      'case.four-list': CaseFourList;
-      'case.one': CaseOne;
-      'case.one-list': CaseOneList;
-      'case.three': CaseThree;
-      'case.three-list': CaseThreeList;
-      'contact.con-list': ContactConList;
-      'contact.info': ContactInfo;
-      'contact.info-list': ContactInfoList;
-      'contact.list': ContactList;
+      'about.actions': AboutActions;
+      'about.ch-list': AboutChList;
+      'about.character': AboutCharacter;
+      'about.outro': AboutOutro;
+      'about.profile': AboutProfile;
+      'about.stack': AboutStack;
+      'about.stack-list': AboutStackList;
+      'about.study': AboutStudy;
+      'about.study-list': AboutStudyList;
+      'contact.form': ContactForm;
       'contact.media': ContactMedia;
+      'contact.socials': ContactSocials;
       'global.company': GlobalCompany;
       'global.footer': GlobalFooter;
       'global.link-list': GlobalLinkList;
       'global.list': GlobalList;
       'global.media': GlobalMedia;
-      'global.one-list': GlobalOneList;
-      'global.step': GlobalStep;
-      'global.step-list': GlobalStepList;
-      'home.about': HomeAbout;
-      'home.banner': HomeBanner;
-      'home.banner-list': HomeBannerList;
-      'home.case': HomeCase;
-      'home.deck': HomeDeck;
-      'home.products': HomeProducts;
-      'product.banner': ProductBanner;
-      'product.color-list': ProductColorList;
-      'product.install': ProductInstall;
-      'product.live': ProductLive;
-      'product.sku': ProductSku;
-      'product.sys-list': ProductSysList;
-      'product.system': ProductSystem;
+      'home.card': HomeCard;
+      'home.entries': HomeEntries;
+      'home.facts': HomeFacts;
+      'home.hero': HomeHero;
+      'home.intro': HomeIntro;
+      'home.life': HomeLife;
+      'home.marquee': HomeMarquee;
+      'home.stats': HomeStats;
+      'home.work': HomeWork;
+      'product.detail': ProductDetail;
+      'product.outro': ProductOutro;
+      'product.sections': ProductSections;
+      'product.small': ProductSmall;
       'shared.attr': SharedAttr;
       'shared.banner': SharedBanner;
       'shared.button': SharedButton;
@@ -880,27 +661,6 @@ declare module '@strapi/strapi' {
       'shared.seo': SharedSeo;
       'shared.text-list': SharedTextList;
       'shared.two': SharedTwo;
-      'table.one': TableOne;
-      'table.one-tbody': TableOneTbody;
-      'table.one-thead': TableOneThead;
-      'table.tbody': TableTbody;
-      'table.tbody-tr': TableTbodyTr;
-      'table.td': TableTd;
-      'table.thead': TableThead;
-      'table.thead-tr': TableTheadTr;
-      'table.three': TableThree;
-      'table.three-group': TableThreeGroup;
-      'table.three-tbody': TableThreeTbody;
-      'table.three-td': TableThreeTd;
-      'table.three-thead': TableThreeThead;
-      'table.three-tr': TableThreeTr;
-      'table.tr': TableTr;
-      'table.two': TableTwo;
-      'table.two-tbody': TableTwoTbody;
-      'table.two-td': TableTwoTd;
-      'table.two-thead': TableTwoThead;
-      'table.two-tr': TableTwoTr;
-      'visualizer.life': VisualizerLife;
     }
   }
 }

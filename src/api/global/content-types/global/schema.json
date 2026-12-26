@@ -28,7 +28,7 @@
       "component": "global.footer",
       "repeatable": false
     },
-    "company": {
+    "site": {
       "type": "component",
       "pluginOptions": {
         "i18n": {
@@ -36,16 +36,6 @@
         }
       },
       "component": "global.company",
-      "repeatable": false
-    },
-    "step": {
-      "type": "component",
-      "pluginOptions": {
-        "i18n": {
-          "localized": true
-        }
-      },
-      "component": "global.step",
       "repeatable": false
     }
   }

@@ -15,16 +15,6 @@
     }
   },
   "attributes": {
-    "banner": {
-      "type": "component",
-      "pluginOptions": {
-        "i18n": {
-          "localized": true
-        }
-      },
-      "component": "shared.banner",
-      "repeatable": false
-    },
     "seo": {
       "type": "component",
       "pluginOptions": {
@@ -35,14 +25,90 @@
       "component": "shared.seo",
       "repeatable": false
     },
-    "content": {
+    "eyebrow": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "title": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "lead": {
       "type": "component",
       "pluginOptions": {
         "i18n": {
           "localized": true
         }
       },
-      "component": "about.content",
+      "component": "shared.text-list",
+      "repeatable": true
+    },
+    "actions": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "about.actions",
+      "repeatable": false
+    },
+    "profile": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "about.profile",
+      "repeatable": false
+    },
+    "study": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "about.study",
+      "repeatable": false
+    },
+    "stack": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "about.stack",
+      "repeatable": false
+    },
+    "character": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "about.character",
+      "repeatable": false
+    },
+    "outro": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "about.outro",
       "repeatable": false
     }
   }

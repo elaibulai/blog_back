@@ -14,7 +14,10 @@
     "address": {
       "type": "text"
     },
-    "whatsapp": {
+    "name": {
+      "type": "string"
+    },
+    "monogram": {
       "type": "string"
     }
   },

@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_about_ch_lists",
+  "info": {
+    "displayName": "chList"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "desc": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

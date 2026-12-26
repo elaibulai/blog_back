@@ -18,13 +18,10 @@
     "name": {
       "type": "string"
     },
-    "phone": {
-      "type": "string"
-    },
     "email": {
       "type": "string"
     },
-    "subject": {
+    "topic": {
       "type": "string"
     },
     "message": {

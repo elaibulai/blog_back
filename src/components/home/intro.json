@@ -1,0 +1,49 @@
+{
+  "collectionName": "components_home_intros",
+  "info": {
+    "displayName": "intro"
+  },
+  "options": {},
+  "attributes": {
+    "index": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "desc": {
+      "type": "text"
+    },
+    "more": {
+      "type": "string"
+    },
+    "lead": {
+      "type": "text"
+    },
+    "facts": {
+      "type": "component",
+      "component": "home.facts",
+      "repeatable": true
+    },
+    "currentlyTitle": {
+      "type": "string"
+    },
+    "currently": {
+      "type": "component",
+      "component": "shared.text-list",
+      "repeatable": true
+    },
+    "skillsTitle": {
+      "type": "string"
+    },
+    "skills": {
+      "type": "component",
+      "component": "shared.text-list",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

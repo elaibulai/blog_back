@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_home_facts",
+  "info": {
+    "displayName": "facts"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "value": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

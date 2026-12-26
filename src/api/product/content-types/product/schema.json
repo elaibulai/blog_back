@@ -15,7 +15,7 @@
     }
   },
   "attributes": {
-    "name": {
+    "title": {
       "type": "string"
     },
     "cover": {
@@ -27,29 +27,15 @@
       ]
     },
     "slug": {
-      "type": "uid",
-      "targetField": "name"
+      "type": "uid"
     },
-    "desc": {
+    "summary": {
       "type": "text",
       "pluginOptions": {
         "i18n": {
           "localized": true
         }
       }
-    },
-    "imgs": {
-      "type": "media",
-      "pluginOptions": {
-        "i18n": {
-          "localized": true
-        }
-      },
-      "multiple": true,
-      "allowedTypes": [
-        "images",
-        "files"
-      ]
     },
     "seo": {
       "type": "component",
@@ -61,25 +47,15 @@
       "component": "shared.seo",
       "repeatable": false
     },
-    "colorList": {
-      "type": "component",
-      "pluginOptions": {
-        "i18n": {
-          "localized": true
-        }
-      },
-      "component": "product.color-list",
-      "repeatable": true
-    },
-    "highlight": {
-      "type": "text",
+    "period": {
+      "type": "string",
       "pluginOptions": {
         "i18n": {
           "localized": true
         }
       }
     },
-    "price": {
+    "year": {
       "type": "string",
       "pluginOptions": {
         "i18n": {
@@ -97,7 +73,7 @@
       "component": "shared.text-list",
       "repeatable": true
     },
-    "sku": {
+    "kicker": {
       "type": "string",
       "pluginOptions": {
         "i18n": {
@@ -105,7 +81,7 @@
         }
       }
     },
-    "subSku": {
+    "role": {
       "type": "string",
       "pluginOptions": {
         "i18n": {
@@ -113,70 +89,51 @@
         }
       }
     },
-    "banner": {
+    "now": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "link": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "facts": {
       "type": "component",
       "pluginOptions": {
         "i18n": {
           "localized": true
         }
       },
-      "component": "product.banner",
+      "component": "shared.list",
       "repeatable": true
     },
-    "live": {
+    "stack": {
       "type": "component",
       "pluginOptions": {
         "i18n": {
           "localized": true
         }
       },
-      "component": "product.live",
-      "repeatable": false
-    },
-    "intro": {
-      "type": "component",
-      "pluginOptions": {
-        "i18n": {
-          "localized": true
-        }
-      },
-      "component": "shared.img-list",
+      "component": "shared.text-list",
       "repeatable": true
     },
-    "system": {
+    "detail": {
       "type": "component",
       "pluginOptions": {
         "i18n": {
           "localized": true
         }
       },
-      "component": "product.system",
+      "component": "product.detail",
       "repeatable": false
-    },
-    "install": {
-      "type": "component",
-      "pluginOptions": {
-        "i18n": {
-          "localized": true
-        }
-      },
-      "component": "product.install",
-      "repeatable": false
-    },
-    "cases": {
-      "type": "relation",
-      "relation": "oneToMany",
-      "target": "api::case.case"
-    },
-    "list": {
-      "type": "component",
-      "pluginOptions": {
-        "i18n": {
-          "localized": true
-        }
-      },
-      "component": "shared.img-list",
-      "repeatable": true
     }
   }
 }

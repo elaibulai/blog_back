@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_home_lives",
+  "info": {
+    "displayName": "life"
+  },
+  "options": {},
+  "attributes": {
+    "index": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "desc": {
+      "type": "text"
+    },
+    "all": {
+      "type": "string"
+    },
+    "entries": {
+      "type": "component",
+      "component": "home.entries",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

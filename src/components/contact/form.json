@@ -1,0 +1,66 @@
+{
+  "collectionName": "components_contact_forms",
+  "info": {
+    "displayName": "form"
+  },
+  "options": {},
+  "attributes": {
+    "namePlaceholder": {
+      "type": "string"
+    },
+    "emailPlaceholder": {
+      "type": "string"
+    },
+    "topic": {
+      "type": "string"
+    },
+    "topics": {
+      "type": "component",
+      "component": "shared.text-list",
+      "repeatable": true
+    },
+    "name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "message": {
+      "type": "string"
+    },
+    "messagePlaceholder": {
+      "type": "string"
+    },
+    "submit": {
+      "type": "string"
+    },
+    "sending": {
+      "type": "string"
+    },
+    "note": {
+      "type": "string"
+    },
+    "errName": {
+      "type": "string"
+    },
+    "errEmail": {
+      "type": "string"
+    },
+    "errMessage": {
+      "type": "string"
+    },
+    "doneTitle": {
+      "type": "string"
+    },
+    "doneDesc": {
+      "type": "string"
+    },
+    "doneMail": {
+      "type": "string"
+    },
+    "again": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

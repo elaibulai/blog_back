@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_home_cards",
+  "info": {
+    "displayName": "card"
+  },
+  "options": {},
+  "attributes": {
+    "monogram": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "nameEn": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string"
+    },
+    "tags": {
+      "type": "component",
+      "component": "shared.text-list",
+      "repeatable": true
+    },
+    "location": {
+      "type": "string"
+    },
+    "period": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_product_details",
+  "info": {
+    "displayName": "detail"
+  },
+  "options": {},
+  "attributes": {
+    "lead": {
+      "type": "text"
+    },
+    "stats": {
+      "type": "component",
+      "component": "shared.list",
+      "repeatable": true
+    },
+    "sections": {
+      "type": "component",
+      "component": "product.sections",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
