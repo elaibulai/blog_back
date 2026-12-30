@@ -1,0 +1,44 @@
+{
+  "collectionName": "components_anime_featureds",
+  "info": {
+    "displayName": "featured"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "note": {
+      "type": "text"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "tracks": {
+      "type": "component",
+      "component": "anime.tracks",
+      "repeatable": true
+    },
+    "kicker": {
+      "type": "string"
+    },
+    "play": {
+      "type": "string"
+    },
+    "pause": {
+      "type": "string"
+    },
+    "nowPlaying": {
+      "type": "string"
+    },
+    "pending": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

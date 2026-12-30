@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_love_nexts",
+  "info": {
+    "displayName": "next"
+  },
+  "options": {},
+  "attributes": {
+    "index": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "href": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

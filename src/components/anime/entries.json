@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_anime_entries",
+  "info": {
+    "displayName": "entries"
+  },
+  "options": {},
+  "attributes": {
+    "index": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "note": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

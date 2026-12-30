@@ -114,6 +114,48 @@ export interface AboutStudyList extends Struct.ComponentSchema {
   };
 }
 
+export interface AnimeEntries extends Struct.ComponentSchema {
+  collectionName: 'components_anime_entries';
+  info: {
+    displayName: 'entries';
+  };
+  attributes: {
+    index: Schema.Attribute.String;
+    note: Schema.Attribute.Text;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface AnimeFeatured extends Struct.ComponentSchema {
+  collectionName: 'components_anime_featureds';
+  info: {
+    displayName: 'featured';
+  };
+  attributes: {
+    image: Schema.Attribute.Media<'images' | 'files'>;
+    kicker: Schema.Attribute.String;
+    note: Schema.Attribute.Text;
+    nowPlaying: Schema.Attribute.String;
+    pause: Schema.Attribute.String;
+    pending: Schema.Attribute.String;
+    play: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+    tracks: Schema.Attribute.Component<'anime.tracks', true>;
+  };
+}
+
+export interface AnimeTracks extends Struct.ComponentSchema {
+  collectionName: 'components_anime_tracks';
+  info: {
+    displayName: 'tracks';
+  };
+  attributes: {
+    caption: Schema.Attribute.String;
+    song: Schema.Attribute.Media<'files' | 'audios'>;
+    title: Schema.Attribute.String;
+  };
+}
+
 export interface ContactForm extends Struct.ComponentSchema {
   collectionName: 'components_contact_forms';
   info: {
@@ -172,6 +214,20 @@ export interface ContactSocials extends Struct.ComponentSchema {
   attributes: {
     href: Schema.Attribute.String;
     label: Schema.Attribute.String;
+  };
+}
+
+export interface GameEntries extends Struct.ComponentSchema {
+  collectionName: 'components_game_entries';
+  info: {
+    displayName: 'entries';
+  };
+  attributes: {
+    image: Schema.Attribute.Media<'images'>;
+    index: Schema.Attribute.String;
+    info: Schema.Attribute.String;
+    note: Schema.Attribute.Text;
+    title: Schema.Attribute.String;
   };
 }
 
@@ -378,6 +434,85 @@ export interface HomeWork extends Struct.ComponentSchema {
   };
 }
 
+export interface LifeEntries extends Struct.ComponentSchema {
+  collectionName: 'components_life_entries';
+  info: {
+    displayName: 'entries';
+  };
+  attributes: {
+    chips: Schema.Attribute.Component<'shared.text-list', true>;
+    index: Schema.Attribute.String;
+    key: Schema.Attribute.String;
+    label: Schema.Attribute.String;
+    tagline: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface LoveGallery extends Struct.ComponentSchema {
+  collectionName: 'components_love_galleries';
+  info: {
+    displayName: 'gallery';
+  };
+  attributes: {
+    items: Schema.Attribute.Component<'love.items', true>;
+    note: Schema.Attribute.String;
+    range: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface LoveItems extends Struct.ComponentSchema {
+  collectionName: 'components_love_items';
+  info: {
+    displayName: 'items';
+  };
+  attributes: {
+    date: Schema.Attribute.String;
+    img: Schema.Attribute.Media<'images' | 'files'>;
+    note: Schema.Attribute.String;
+    place: Schema.Attribute.String;
+  };
+}
+
+export interface LoveNext extends Struct.ComponentSchema {
+  collectionName: 'components_love_nexts';
+  info: {
+    displayName: 'next';
+  };
+  attributes: {
+    href: Schema.Attribute.String;
+    index: Schema.Attribute.String;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface LoveSong extends Struct.ComponentSchema {
+  collectionName: 'components_love_songs';
+  info: {
+    displayName: 'song';
+  };
+  attributes: {
+    author: Schema.Attribute.String;
+    cover: Schema.Attribute.Media<'images' | 'files'>;
+    kicker: Schema.Attribute.String;
+    song: Schema.Attribute.Media<'files' | 'audios'>;
+    title: Schema.Attribute.String;
+  };
+}
+
+export interface LoveTimeline extends Struct.ComponentSchema {
+  collectionName: 'components_love_timelines';
+  info: {
+    displayName: 'timeline';
+  };
+  attributes: {
+    desc: Schema.Attribute.Text;
+    title: Schema.Attribute.String;
+    year: Schema.Attribute.String;
+  };
+}
+
 export interface ProductDetail extends Struct.ComponentSchema {
   collectionName: 'components_product_details';
   info: {
@@ -488,6 +623,17 @@ export interface SharedLongText extends Struct.ComponentSchema {
     displayName: 'longText';
   };
   attributes: {};
+}
+
+export interface SharedPager extends Struct.ComponentSchema {
+  collectionName: 'components_shared_pagers';
+  info: {
+    displayName: 'pager';
+  };
+  attributes: {
+    next: Schema.Attribute.Component<'love.next', false>;
+    prev: Schema.Attribute.Component<'love.next', false>;
+  };
 }
 
 export interface SharedRichFaq extends Struct.ComponentSchema {
@@ -623,9 +769,13 @@ declare module '@strapi/strapi' {
       'about.stack-list': AboutStackList;
       'about.study': AboutStudy;
       'about.study-list': AboutStudyList;
+      'anime.entries': AnimeEntries;
+      'anime.featured': AnimeFeatured;
+      'anime.tracks': AnimeTracks;
       'contact.form': ContactForm;
       'contact.media': ContactMedia;
       'contact.socials': ContactSocials;
+      'game.entries': GameEntries;
       'global.company': GlobalCompany;
       'global.footer': GlobalFooter;
       'global.link-list': GlobalLinkList;
@@ -640,6 +790,12 @@ declare module '@strapi/strapi' {
       'home.marquee': HomeMarquee;
       'home.stats': HomeStats;
       'home.work': HomeWork;
+      'life.entries': LifeEntries;
+      'love.gallery': LoveGallery;
+      'love.items': LoveItems;
+      'love.next': LoveNext;
+      'love.song': LoveSong;
+      'love.timeline': LoveTimeline;
       'product.detail': ProductDetail;
       'product.outro': ProductOutro;
       'product.sections': ProductSections;
@@ -650,6 +806,7 @@ declare module '@strapi/strapi' {
       'shared.img-list': SharedImgList;
       'shared.list': SharedList;
       'shared.long-text': SharedLongText;
+      'shared.pager': SharedPager;
       'shared.rich-faq': SharedRichFaq;
       'shared.rich-image-text': SharedRichImageText;
       'shared.rich-img-item': SharedRichImgItem;

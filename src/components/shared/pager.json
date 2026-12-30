@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_shared_pagers",
+  "info": {
+    "displayName": "pager"
+  },
+  "options": {},
+  "attributes": {
+    "prev": {
+      "type": "component",
+      "component": "love.next",
+      "repeatable": false
+    },
+    "next": {
+      "type": "component",
+      "component": "love.next",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}
